@@ -1,5 +1,10 @@
 # TERRA — Remote Sensing & Vegetation Intelligence Studio
 
+[![Watch the demo](media/poster.jpg)](media/demo.mp4)
+
+▶ **[Watch the demo video](media/demo.mp4)**
+
+
 Day 15 of the 60-Day End-of-Year Project Marathon.
 
 TERRA is an educational Earth-observation application using synthetic red and near-infrared imagery. It computes NDVI, visualises vegetation classes, compares two simulated observation periods, and exports pixel-level results.
